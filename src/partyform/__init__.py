@@ -26,6 +26,7 @@ ENTITY_KEY = "party"
 FLOOR_KEY = "min_stage"
 LIMIT_MAX = 50
 POSITIONAL = ("id", "at", "party", "gear", "stage")
+NOTE_SUFFIX = " party ready"
 
 
 class Meter:
